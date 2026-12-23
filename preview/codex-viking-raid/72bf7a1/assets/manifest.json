@@ -1,0 +1,1195 @@
+{
+ "bundles": {
+  "terrain": {
+   "hidpi": false,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x256"
+     ],
+     "frames": 83,
+     "vramMB": 1
+    }
+   }
+  },
+  "keep": {
+   "hidpi": false,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1916x1380"
+     ],
+     "frames": 60,
+     "vramMB": 10.1
+    }
+   }
+  },
+  "lookout": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "988x964"
+     ],
+     "frames": 60,
+     "vramMB": 3.6
+    },
+    "2x": {
+     "pages": [
+      "2036x1652"
+     ],
+     "frames": 60,
+     "vramMB": 12.8
+    }
+   }
+  },
+  "ship_SE": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "2032x792"
+     ],
+     "frames": 35,
+     "vramMB": 6.1
+    },
+    "2x": {
+     "pages": [
+      "4088x1564"
+     ],
+     "frames": 35,
+     "vramMB": 24.4
+    }
+   }
+  },
+  "hero_asa": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x368"
+     ],
+     "frames": 176,
+     "vramMB": 1.4
+    },
+    "2x": {
+     "pages": [
+      "2048x564"
+     ],
+     "frames": 176,
+     "vramMB": 4.4
+    }
+   }
+  },
+  "props": {
+   "hidpi": false,
+   "variants": {
+    "1x": {
+     "pages": [
+      "512x212"
+     ],
+     "frames": 44,
+     "vramMB": 0.4
+    }
+   }
+  },
+  "towers": {
+   "hidpi": false,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x380"
+     ],
+     "frames": 73,
+     "vramMB": 1.5
+    }
+   }
+  },
+  "longship": {
+   "hidpi": false,
+   "variants": {
+    "1x": {
+     "pages": [
+      "940x1004"
+     ],
+     "frames": 20,
+     "vramMB": 3.6
+    }
+   }
+  },
+  "ship_SW": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "2048x708"
+     ],
+     "frames": 35,
+     "vramMB": 5.5
+    },
+    "2x": {
+     "pages": [
+      "3984x1372"
+     ],
+     "frames": 35,
+     "vramMB": 20.9
+    }
+   }
+  },
+  "ship_NW": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "2032x756"
+     ],
+     "frames": 35,
+     "vramMB": 5.9
+    },
+    "2x": {
+     "pages": [
+      "4044x1348"
+     ],
+     "frames": 35,
+     "vramMB": 20.8
+    }
+   }
+  },
+  "ship_NE": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "2048x816"
+     ],
+     "frames": 35,
+     "vramMB": 6.4
+    },
+    "2x": {
+     "pages": [
+      "4016x1568"
+     ],
+     "frames": 35,
+     "vramMB": 24
+    }
+   }
+  },
+  "units": {
+   "hidpi": false,
+   "variants": {
+    "1x": {
+     "pages": [
+      "2048x780"
+     ],
+     "frames": 832,
+     "vramMB": 6.1
+    }
+   }
+  },
+  "swim": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x724"
+     ],
+     "frames": 288,
+     "vramMB": 2.8
+    },
+    "2x": {
+     "pages": [
+      "2048x1148"
+     ],
+     "frames": 288,
+     "vramMB": 9
+    }
+   }
+  },
+  "fx": {
+   "hidpi": false,
+   "variants": {
+    "1x": {
+     "pages": [
+      "256x188"
+     ],
+     "frames": 67,
+     "vramMB": 0.2
+    }
+   }
+  },
+  "ui": {
+   "hidpi": false,
+   "variants": {
+    "1x": {
+     "pages": [
+      "508x232"
+     ],
+     "frames": 43,
+     "vramMB": 0.4
+    }
+   }
+  },
+  "hud": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "500x288"
+     ],
+     "frames": 30,
+     "vramMB": 0.5
+    },
+    "2x": {
+     "pages": [
+      "1020x416"
+     ],
+     "frames": 30,
+     "vramMB": 1.6
+    }
+   }
+  },
+  "gems": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "256x164"
+     ],
+     "frames": 22,
+     "vramMB": 0.2
+    },
+    "2x": {
+     "pages": [
+      "512x288"
+     ],
+     "frames": 22,
+     "vramMB": 0.6
+    }
+   }
+  },
+  "raidfx": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "512x312"
+     ],
+     "frames": 32,
+     "vramMB": 0.6
+    },
+    "2x": {
+     "pages": [
+      "1020x544"
+     ],
+     "frames": 32,
+     "vramMB": 2.1
+    }
+   }
+  },
+  "powers": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "500x440"
+     ],
+     "frames": 41,
+     "vramMB": 0.8
+    },
+    "2x": {
+     "pages": [
+      "1024x792"
+     ],
+     "frames": 41,
+     "vramMB": 3.1
+    }
+   }
+  },
+  "witch": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1020x300"
+     ],
+     "frames": 89,
+     "vramMB": 1.2
+    },
+    "2x": {
+     "pages": [
+      "1024x952"
+     ],
+     "frames": 89,
+     "vramMB": 3.7
+    }
+   }
+  },
+  "leprechaun_run": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "504x312"
+     ],
+     "frames": 42,
+     "vramMB": 0.6
+    },
+    "2x": {
+     "pages": [
+      "1024x512"
+     ],
+     "frames": 42,
+     "vramMB": 2
+    }
+   }
+  },
+  "portraits": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x800"
+     ],
+     "frames": 86,
+     "vramMB": 3.1
+    },
+    "2x": {
+     "pages": [
+      "2048x1452"
+     ],
+     "frames": 86,
+     "vramMB": 11.3
+    }
+   }
+  },
+  "backdrop": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1288x728"
+     ],
+     "frames": 1,
+     "vramMB": 3.6
+    },
+    "2x": {
+     "pages": [
+      "2568x1448"
+     ],
+     "frames": 1,
+     "vramMB": 14.2
+    }
+   }
+  },
+  "hero_asger": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x460"
+     ],
+     "frames": 176,
+     "vramMB": 1.8
+    },
+    "2x": {
+     "pages": [
+      "2048x732"
+     ],
+     "frames": 176,
+     "vramMB": 5.7
+    }
+   }
+  },
+  "hero_bragi": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x408"
+     ],
+     "frames": 176,
+     "vramMB": 1.6
+    },
+    "2x": {
+     "pages": [
+      "2032x664"
+     ],
+     "frames": 176,
+     "vramMB": 5.1
+    }
+   }
+  },
+  "hero_brand": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x412"
+     ],
+     "frames": 176,
+     "vramMB": 1.6
+    },
+    "2x": {
+     "pages": [
+      "2044x632"
+     ],
+     "frames": 176,
+     "vramMB": 4.9
+    }
+   }
+  },
+  "hero_geir": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x376"
+     ],
+     "frames": 176,
+     "vramMB": 1.5
+    },
+    "2x": {
+     "pages": [
+      "2044x576"
+     ],
+     "frames": 176,
+     "vramMB": 4.5
+    }
+   }
+  },
+  "hero_grim": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x476"
+     ],
+     "frames": 176,
+     "vramMB": 1.9
+    },
+    "2x": {
+     "pages": [
+      "2044x752"
+     ],
+     "frames": 176,
+     "vramMB": 5.9
+    }
+   }
+  },
+  "hero_gudrun": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x488"
+     ],
+     "frames": 176,
+     "vramMB": 1.9
+    },
+    "2x": {
+     "pages": [
+      "2048x756"
+     ],
+     "frames": 176,
+     "vramMB": 5.9
+    }
+   }
+  },
+  "hero_hallvard": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x392"
+     ],
+     "frames": 176,
+     "vramMB": 1.5
+    },
+    "2x": {
+     "pages": [
+      "2048x600"
+     ],
+     "frames": 176,
+     "vramMB": 4.7
+    }
+   }
+  },
+  "hero_hroth": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x400"
+     ],
+     "frames": 176,
+     "vramMB": 1.6
+    },
+    "2x": {
+     "pages": [
+      "2048x632"
+     ],
+     "frames": 176,
+     "vramMB": 4.9
+    }
+   }
+  },
+  "hero_ironjaw": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x408"
+     ],
+     "frames": 176,
+     "vramMB": 1.6
+    },
+    "2x": {
+     "pages": [
+      "2044x616"
+     ],
+     "frames": 176,
+     "vramMB": 4.8
+    }
+   }
+  },
+  "hero_kettil": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x408"
+     ],
+     "frames": 176,
+     "vramMB": 1.6
+    },
+    "2x": {
+     "pages": [
+      "2044x700"
+     ],
+     "frames": 176,
+     "vramMB": 5.5
+    }
+   }
+  },
+  "hero_lodin": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x412"
+     ],
+     "frames": 176,
+     "vramMB": 1.6
+    },
+    "2x": {
+     "pages": [
+      "2048x656"
+     ],
+     "frames": 176,
+     "vramMB": 5.1
+    }
+   }
+  },
+  "hero_oddny": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x312"
+     ],
+     "frames": 176,
+     "vramMB": 1.2
+    },
+    "2x": {
+     "pages": [
+      "1024x948"
+     ],
+     "frames": 176,
+     "vramMB": 3.7
+    }
+   }
+  },
+  "hero_orm": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x380"
+     ],
+     "frames": 176,
+     "vramMB": 1.5
+    },
+    "2x": {
+     "pages": [
+      "2048x592"
+     ],
+     "frames": 176,
+     "vramMB": 4.6
+    }
+   }
+  },
+  "hero_ragna": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x396"
+     ],
+     "frames": 176,
+     "vramMB": 1.5
+    },
+    "2x": {
+     "pages": [
+      "2048x676"
+     ],
+     "frames": 176,
+     "vramMB": 5.3
+    }
+   }
+  },
+  "hero_ragnhild": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x464"
+     ],
+     "frames": 176,
+     "vramMB": 1.8
+    },
+    "2x": {
+     "pages": [
+      "2048x728"
+     ],
+     "frames": 176,
+     "vramMB": 5.7
+    }
+   }
+  },
+  "hero_saeunn": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x372"
+     ],
+     "frames": 176,
+     "vramMB": 1.5
+    },
+    "2x": {
+     "pages": [
+      "2048x564"
+     ],
+     "frames": 176,
+     "vramMB": 4.4
+    }
+   }
+  },
+  "hero_svala": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x312"
+     ],
+     "frames": 176,
+     "vramMB": 1.2
+    },
+    "2x": {
+     "pages": [
+      "1024x936"
+     ],
+     "frames": 176,
+     "vramMB": 3.7
+    }
+   }
+  },
+  "hero_thora": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x452"
+     ],
+     "frames": 176,
+     "vramMB": 1.8
+    },
+    "2x": {
+     "pages": [
+      "2048x628"
+     ],
+     "frames": 176,
+     "vramMB": 4.9
+    }
+   }
+  },
+  "hero_ylva": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x476"
+     ],
+     "frames": 176,
+     "vramMB": 1.9
+    },
+    "2x": {
+     "pages": [
+      "2048x764"
+     ],
+     "frames": 176,
+     "vramMB": 6
+    }
+   }
+  },
+  "enemy_arlecchino": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x324"
+     ],
+     "frames": 176,
+     "vramMB": 1.3
+    },
+    "2x": {
+     "pages": [
+      "1024x972"
+     ],
+     "frames": 176,
+     "vramMB": 3.8
+    }
+   }
+  },
+  "enemy_bunny": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x476"
+     ],
+     "frames": 176,
+     "vramMB": 1.9
+    },
+    "2x": {
+     "pages": [
+      "2048x772"
+     ],
+     "frames": 176,
+     "vramMB": 6
+    }
+   }
+  },
+  "enemy_capitano": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x552"
+     ],
+     "frames": 176,
+     "vramMB": 2.2
+    },
+    "2x": {
+     "pages": [
+      "2048x888"
+     ],
+     "frames": 176,
+     "vramMB": 6.9
+    }
+   }
+  },
+  "enemy_clown": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x368"
+     ],
+     "frames": 176,
+     "vramMB": 1.4
+    },
+    "2x": {
+     "pages": [
+      "2048x568"
+     ],
+     "frames": 176,
+     "vramMB": 4.4
+    }
+   }
+  },
+  "enemy_count": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x316"
+     ],
+     "frames": 176,
+     "vramMB": 1.2
+    },
+    "2x": {
+     "pages": [
+      "1024x952"
+     ],
+     "frames": 176,
+     "vramMB": 3.7
+    }
+   }
+  },
+  "enemy_cupid": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "512x488"
+     ],
+     "frames": 176,
+     "vramMB": 1
+    },
+    "2x": {
+     "pages": [
+      "1024x712"
+     ],
+     "frames": 176,
+     "vramMB": 2.8
+    }
+   }
+  },
+  "enemy_disco": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x416"
+     ],
+     "frames": 176,
+     "vramMB": 1.6
+    },
+    "2x": {
+     "pages": [
+      "2048x648"
+     ],
+     "frames": 176,
+     "vramMB": 5.1
+    }
+   }
+  },
+  "enemy_ginger": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x420"
+     ],
+     "frames": 176,
+     "vramMB": 1.6
+    },
+    "2x": {
+     "pages": [
+      "2048x704"
+     ],
+     "frames": 176,
+     "vramMB": 5.5
+    }
+   }
+  },
+  "enemy_leprechaun": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x296"
+     ],
+     "frames": 176,
+     "vramMB": 1.2
+    },
+    "2x": {
+     "pages": [
+      "1024x916"
+     ],
+     "frames": 176,
+     "vramMB": 3.6
+    }
+   }
+  },
+  "enemy_mime": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x312"
+     ],
+     "frames": 176,
+     "vramMB": 1.2
+    },
+    "2x": {
+     "pages": [
+      "1024x936"
+     ],
+     "frames": 176,
+     "vramMB": 3.7
+    }
+   }
+  },
+  "enemy_mummy": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x308"
+     ],
+     "frames": 176,
+     "vramMB": 1.2
+    },
+    "2x": {
+     "pages": [
+      "1024x920"
+     ],
+     "frames": 176,
+     "vramMB": 3.6
+    }
+   }
+  },
+  "enemy_pantalone": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x376"
+     ],
+     "frames": 176,
+     "vramMB": 1.5
+    },
+    "2x": {
+     "pages": [
+      "2028x584"
+     ],
+     "frames": 176,
+     "vramMB": 4.5
+    }
+   }
+  },
+  "enemy_pulcinella": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x464"
+     ],
+     "frames": 176,
+     "vramMB": 1.8
+    },
+    "2x": {
+     "pages": [
+      "2048x720"
+     ],
+     "frames": 176,
+     "vramMB": 5.6
+    }
+   }
+  },
+  "enemy_sackhead": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x456"
+     ],
+     "frames": 176,
+     "vramMB": 1.8
+    },
+    "2x": {
+     "pages": [
+      "2048x664"
+     ],
+     "frames": 176,
+     "vramMB": 5.2
+    }
+   }
+  },
+  "enemy_santa": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x512"
+     ],
+     "frames": 176,
+     "vramMB": 2
+    },
+    "2x": {
+     "pages": [
+      "2048x864"
+     ],
+     "frames": 176,
+     "vramMB": 6.8
+    }
+   }
+  },
+  "enemy_snowman": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x464"
+     ],
+     "frames": 176,
+     "vramMB": 1.8
+    },
+    "2x": {
+     "pages": [
+      "2032x740"
+     ],
+     "frames": 176,
+     "vramMB": 5.7
+    }
+   }
+  },
+  "enemy_stitched": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x476"
+     ],
+     "frames": 176,
+     "vramMB": 1.9
+    },
+    "2x": {
+     "pages": [
+      "2044x752"
+     ],
+     "frames": 176,
+     "vramMB": 5.9
+    }
+   }
+  },
+  "enemy_toothfairy": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x444"
+     ],
+     "frames": 176,
+     "vramMB": 1.7
+    },
+    "2x": {
+     "pages": [
+      "2036x704"
+     ],
+     "frames": 176,
+     "vramMB": 5.5
+    }
+   }
+  },
+  "enemy_witch": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x512"
+     ],
+     "frames": 176,
+     "vramMB": 2
+    },
+    "2x": {
+     "pages": [
+      "2032x856"
+     ],
+     "frames": 176,
+     "vramMB": 6.6
+    }
+   }
+  },
+  "enemy_wolfman": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x392"
+     ],
+     "frames": 176,
+     "vramMB": 1.5
+    },
+    "2x": {
+     "pages": [
+      "2048x632"
+     ],
+     "frames": 176,
+     "vramMB": 4.9
+    }
+   }
+  },
+  "zombie_rotling": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "512x476"
+     ],
+     "frames": 136,
+     "vramMB": 0.9
+    },
+    "2x": {
+     "pages": [
+      "1024x672"
+     ],
+     "frames": 136,
+     "vramMB": 2.6
+    }
+   }
+  },
+  "zombie_bloomhead": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "512x512"
+     ],
+     "frames": 136,
+     "vramMB": 1
+    },
+    "2x": {
+     "pages": [
+      "1020x780"
+     ],
+     "frames": 136,
+     "vramMB": 3
+    }
+   }
+  },
+  "zombie_mossjarl": {
+   "hidpi": true,
+   "variants": {
+    "1x": {
+     "pages": [
+      "1024x440"
+     ],
+     "frames": 136,
+     "vramMB": 1.7
+    },
+    "2x": {
+     "pages": [
+      "2048x760"
+     ],
+     "frames": 136,
+     "vramMB": 5.9
+    }
+   }
+  },
+  "extras": {
+   "hidpi": false,
+   "variants": {
+    "1x": {
+     "pages": [
+      "172x40"
+     ],
+     "frames": 6,
+     "vramMB": 0
+    }
+   }
+  }
+ }
+}

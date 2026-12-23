@@ -3,6 +3,12 @@
     "branch": "codex/viking-raid",
     "builds": [
       {
+        "hash": "72bf7a1",
+        "sha": "72bf7a1a7f5182efa0e027092436914bdecc5ac5",
+        "date": "2026-12-23T17:17:45.000Z",
+        "subject": "Keep retry and victory screens responsive during combat slow motion"
+      },
+      {
         "hash": "22ceae7",
         "sha": "22ceae7e675ed76c9628e324d93cb7ad99217303",
         "date": "2026-12-23T17:11:27.000Z",
