@@ -1,1 +1,13 @@
-{}
+{
+  "codex-viking-raid": {
+    "branch": "codex/viking-raid",
+    "builds": [
+      {
+        "hash": "22ceae7",
+        "sha": "22ceae7e675ed76c9628e324d93cb7ad99217303",
+        "date": "2026-12-23T17:11:27.000Z",
+        "subject": "Keep hero choices clear of battle hints and refresh the campaign gallery"
+      }
+    ]
+  }
+}
